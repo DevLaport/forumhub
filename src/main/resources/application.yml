@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/forumhub
+    username: forum_user
+    password: forum_pass
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate.format_sql: true
+
+api:
+  security:
+    token-secret: "TROQUE_POR_UM_SEGREDO_BEM_GRANDE_E_ALEATORIO"
+    issuer: "forum-hub"
+    expiration-minutes: 120
